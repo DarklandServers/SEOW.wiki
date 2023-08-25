@@ -1,11 +1,6 @@
 # SEOW RP GAMEMODE
 
-- [**_Classes_**](#classes)
-- [**_City Living_**](#city-living)
-- [**_Thug Life_**](#thug-life)
-- [**_Properties_**](#properties)
-- [**_Vehicles_**](#vehicles)
-- [**_Government_**](#government)
+
 
 |          **Game Features**           | **Not Started** | **In-Progress** | **On-Hold** | **Complete** |
 | :----------------------------------: | :-------------: | :-------------: | :---------: | :----------: |
